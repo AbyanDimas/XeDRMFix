@@ -60,4 +60,6 @@ Load `XeDRMFix.kext` after `Lilu.kext` in OpenCore (`Kernel -> Add`, `MinKernel 
 
 ## Credits
 
-- [Acidanthera](https://github.com/acidanthera) (`Lilu`, `MacKernelSDK`, `acidanthera/bugtracker#2575` root-cause analysis)
+- [Acidanthera](https://github.com/acidanthera) (Lilu, MacKernelSDK, acidanthera/bugtracker#2575 root-cause analysis)
+
+Detailed root-cause hashes, PageGuard notes, and 50-cycle verification logs: [docs/hp14s-notes.md](docs/hp14s-notes.md).
